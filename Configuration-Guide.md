@@ -3,7 +3,7 @@
 
 ## Clone the repository:
 ```markdown
-https://github.com/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform.git
+https://github.com/kavicastelo/ai-geospatial-platform.git
 ```
 
 ## Pre requests
