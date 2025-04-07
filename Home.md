@@ -1,12 +1,12 @@
 # Urban Air Quality Monitoring and Prediction System
 
-![commit activity](https://img.shields.io/github/commit-activity/y/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform/main)
-![GitHub language count](https://img.shields.io/github/languages/count/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform)
-![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform/ci.yml?branch=main&label=CI%2FCD%20workflow)
+![commit activity](https://img.shields.io/github/commit-activity/y/kavicastelo/ai-geospatial-platform/main)
+![GitHub language count](https://img.shields.io/github/languages/count/kavicastelo/ai-geospatial-platform)
+![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/kavicastelo/ai-geospatial-platform/ci.yml?branch=main&label=CI%2FCD%20workflow)
 ![Netlify](https://img.shields.io/netlify/84cd0792-91fd-49b8-9fe9-bc52d7e78a3d)
 ![Website](https://img.shields.io/website?url=https%3A%2F%2Furban-air-quality-monitor.netlify.app)
-![GitHub License](https://img.shields.io/github/license/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform)
-![GitHub Release](https://img.shields.io/github/v/release/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform)
+![GitHub License](https://img.shields.io/github/license/kavicastelo/ai-geospatial-platform)
+![GitHub Release](https://img.shields.io/github/v/release/kavicastelo/ai-geospatial-platform)
 
 
 ## System Config
@@ -14,7 +14,7 @@
 
 ## Clone the repository:
 ```markdown
-https://github.com/kavicastelo/Ethical-AI-driven-Geographic-Analytics-Platform.git
+https://github.com/kavicastelo/ai-geospatial-platform.git
 ```
 
 ## Pre requests
